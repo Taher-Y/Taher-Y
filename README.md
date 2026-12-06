@@ -32,6 +32,7 @@ I build machine-learning solutions end to end, from collecting and cleaning data
 - Collected about **2M real-time traffic records** for 91 Riyadh streets with the HERE Traffic API
 - Congestion forecasting (LSTM, ARIMA, gradient boosting): **40% lower error than the persistence baseline** at a 2-hour horizon
 - Least-congested routing and multi-stop trip ordering on interactive maps
+- 🖥️ **[Live interactive demo](https://riyadh-traffic-route-optimizer-yhaqd85gsvbks9bqqjksi6.streamlit.app/)** — street forecasts, congestion map and departure planner
 `Python · TensorFlow · scikit-learn · NetworkX · Folium · HERE API`
 
 **🧪 [Molecular Property Prediction with Graph Neural Networks](https://github.com/Taher-Y/Project)** *(graduate research)*
