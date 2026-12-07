@@ -1,5 +1,7 @@
 ## Hi, I'm Taher 👋
 
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Taher_Mutanbak-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/taher-mutanbak/)
+
 **AI / Machine Learning engineer** · MSc in Artificial Intelligence · Riyadh, Saudi Arabia
 
 I build machine-learning solutions end to end, from collecting and cleaning data to modelling, evaluation and deployment. My recent work focuses on **traffic and urban mobility**, **deep learning** and **AI for drug discovery**.
